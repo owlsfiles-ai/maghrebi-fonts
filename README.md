@@ -1,5 +1,13 @@
 # خطوط مغربية حرة — Maghrebi Fonts
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `maghrebi-fonts-v0.1.0.zip`](https://github.com/owlsfiles-ai/maghrebi-fonts/releases/download/v0.1.0/maghrebi-fonts-v0.1.0.zip)
+- [⬇️ `SHA256SUMS.txt`](https://github.com/owlsfiles-ai/maghrebi-fonts/releases/download/v0.1.0/SHA256SUMS.txt)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/maghrebi-fonts/releases)
+<!-- downloads:end -->
+
 ثلاث عائلات خط مغربي (مغاربي) حرة برخصة **SIL OFL 1.1**، كل عائلة بثلاثة أوزان:
 خفيف / عادي / عريض، بصيغتي TTF وWOFF2 — تسعة خطوط صالحة للمصحف والكتب
 والمراسلات والعناوين والويب والتطبيقات.
